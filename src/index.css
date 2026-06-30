@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Libre+Franklin:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-institutional-navy: #00204E;
+  --color-prestige-gold: #8A704C;
+  --color-surface-tan: #E8E2DA;
+  --color-deep-midnight: #151C55;
+  --color-warm-white: #F9F8F6;
+  
+  --color-surface: #fbf8ff;
+  --color-surface-dim: #d5d7ff;
+  --color-surface-bright: #fbf8ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f4f2ff;
+  --color-surface-container: #edecff;
+  --color-surface-container-high: #e6e6ff;
+  --color-surface-container-highest: #dfe0ff;
+  --color-on-surface: #0d144e;
+  --color-on-surface-variant: #44474f;
+
+  --font-display: "Oswald", sans-serif;
+  --font-body: "Libre Franklin", sans-serif;
+}
+
+@layer utilities {
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SMU Campus Portal",
+  "description": "An interactive, highly polished, and responsive replica of the Singapore Management University (SMU) web portal featuring real-time program explorers, dynamic news highlights, events calendar, and interactive social feeds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
